@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Panel Admin</title>
+</head>
+<body>
+    <h1>Panel de Administración</h1>
+    
+    <h2>Añadir Usuario</h2>
+    <form>
+        <label for="nombre">Nombre:</label>
+        <input type="text" id="nombre" name="nombre">
+        <br>
+        <label for="password">contraseña:</label>
+        <input type="password" id="password" name="password">
+        <br>
+        <label for="rol">Rol:</label>
+        <select id="rol" name="rol">
+            <option value="admin">Admin</option>
+            <option value="usuario">Usuario</option>
+        </select>
+        <button type="submit">Guardar</button>
+        <button type="button">Cancelar</button>
+    </form>
+
+    <h2>Lista de Usuarios</h2>
